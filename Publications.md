@@ -1,4 +1,3 @@
-# Publications Overview #
 This page contains scientific references to publications and talks related to the HyperAdapt toolkit.
 
 ## 2011 ##
