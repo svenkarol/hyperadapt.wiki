@@ -303,6 +303,7 @@ PX-Weave can be configured via a weaver configuration file as shown below. A `we
 ## Integration into Transformation Engines ##
 
 ![http://hyperadapt.googlecode.com/svn/wiki/figures/environment.png](http://hyperadapt.googlecode.com/svn/wiki/figures/environment.png)
+![](http://hyperadapt.googlecode.com/svn/wiki/figures/environment.png)
 
 ### Integration Concept ###
 
